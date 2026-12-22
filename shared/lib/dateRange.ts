@@ -48,7 +48,7 @@ export function getDateRange(range: DateRange): {
   const d = today.getUTCDate();
 
   if (range === 'tomorrow') {
-    return { endDate: calendarDate(y, m, d + 2) };
+    return { endDate: calendarDate(y, m, d + 1) };
   }
 
   if (range === 'today') {
